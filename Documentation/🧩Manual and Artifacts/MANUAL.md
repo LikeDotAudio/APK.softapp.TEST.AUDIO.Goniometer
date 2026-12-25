@@ -13,7 +13,7 @@ It also shows a correlation number from -1 to +1.
 - Use a current browser with Web Audio.
 - For **Mic In**, use `localhost` or HTTPS and permit the microphone.
 
-WARNING: The trace is mirrored against the labels. A signal in the left channel only draws toward the **R** label.
+WARNING: The trace goes the opposite way to the labels. A signal in the left channel only draws toward the **R** label.
 
 ## Start
 
